@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y citas | MYS, asesoría de visas</title>
+<meta name="description" content="Agenda tu asesoría de visa. Cuéntanos tu destino y tu motivo por formulario o WhatsApp.">
+<meta property="og:title" content="Contacto y citas | MYS, asesoría de visas">
+<meta property="og:description" content="Agenda tu asesoría de visa. Cuéntanos tu destino y tu motivo por formulario o WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_LA">
+<meta name="theme-color" content="#CCE0EA">
+<link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..112.5,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/mys.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.MYSlisto)document.documentElement.classList.remove('js')},3500)</script>
+</head>
+<body class="con-foto">
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="cabecera">
+  <div class="cabecera__fila">
+    <a class="marca" href="index.html" aria-label="MYS, Multigestiones y Servicios, S.A. Ir al inicio"><svg viewBox="-1 -40 282 141" aria-hidden="true"><path fill="currentColor" d="M0,100V0H22L52,50 82,0H104V100H84V36L59,78H45L20,36V100Z"/><g transform="translate(107,0)"><path fill="currentColor" d="M0,0H23L46.1,38.6 56,60.5V100H36V60Z"/><path fill="#D4222A" d="M93.3,-40H116.3L56,60.5 46.1,38.6Z"/></g><path fill="currentColor" transform="translate(196,0)" d="M83,30H62C61,22 54,18 42,18C29,18 21,22 21,29C21,37 29,39 45,41C70,44 84,51 84,71C84,90 68,101 43,101C17,101 0,90 -1,68H20C21,78 29,83 43,83C56,83 63,79 63,71C63,63 55,61 39,59C14,56 0,48 0,30C0,11 16,-1 42,-1C67,-1 82,11 83,30Z"/></svg><span class="marca__nombre">Multigestiones<br>y Servicios, S.A.</span></a>
+    <button class="menu-abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="destinos.html">Destinos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="boton boton--granate" href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="interna" style="--texto:55fr">
+  <picture class="interna__foto"><source media="(max-width: 1300px) and (max-aspect-ratio: 1/1)" srcset="img/portada-contacto-alta.webp" width="1200" height="1800"><img src="img/portada-contacto-1600.webp" srcset="img/portada-contacto-1600.webp 1600w, img/portada-contacto.webp 2560w" sizes="100vw" alt="Cliente conversa por videollamada con la asesora de MYS desde su mesa" width="2560" height="1440" fetchpriority="high" style="--x:60%;--y:72%"></picture>
+  <div class="interna__texto"><h1 class="portada" data-sube>Agenda tu asesoría de visa</h1><p class="guia" data-sube style="--i:1">Hablamos por videollamada, desde donde estés. Cuéntanos a dónde vas y te decimos por dónde empezar.</p><div class="hero__acciones" data-sube style="--i:2"><a class="boton" href="#datos">Llenar mis datos</a></div></div>
+</section>
+<section class="contacto" id="datos" aria-labelledby="t-datos">
+  <div class="contacto__form">
+    <h2 class="titulo" id="t-datos">Cuéntanos tu viaje</h2>
+    <p style="margin-top:16px;max-width:52ch">Llena estos datos y prepararemos un mensaje para enviarlo por WhatsApp. No escribas números de pasaporte ni datos bancarios.</p>
+    <form data-contacto novalidate>
+      <div class="campo"><label for="c-nombre">Nombre completo</label><input id="c-nombre" name="nombre" autocomplete="name" required aria-describedby="f-nombre"><p class="falla" id="f-nombre" hidden>Escribe tu nombre.</p></div>
+      <div class="campo"><label for="c-tel">Teléfono o WhatsApp</label><input id="c-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-tel"><p class="falla" id="f-tel" hidden>Escribe un número con al menos 8 dígitos.</p></div>
+      <div class="campo"><label for="c-destino">Destino</label><select id="c-destino" name="destino"><option value="eeuu">Estados Unidos</option><option value="canada">Canadá</option><option value="espana">España</option><option value="mexico">México</option><option value="reinounido">Reino Unido</option><option value="australia">Australia</option><option value="otro">Otro país</option></select></div>
+      <div class="campo"><label for="c-motivo">Motivo</label><select id="c-motivo" name="motivo"><option value="turismo">Turismo o visita</option><option value="estudio">Estudios</option><option value="trabajo">Trabajo</option><option value="negocios">Negocios y eventos</option><option value="renovacion">Renovación</option><option value="negada">Visa negada</option></select></div>
+      <div class="traida ancho" data-traida hidden><p class="sub" data-traida-visa></p><p data-traida-docs></p></div>
+      <div class="campo ancho"><label for="c-mensaje">Cuéntanos tu caso (opcional)</label><textarea id="c-mensaje" name="mensaje" rows="4"></textarea></div>
+      <label class="ancho casilla" for="c-acepto"><input id="c-acepto" type="checkbox" required aria-describedby="f-acepto"><span>Acepto que MYS use estos datos para contactarme, según su <a href="legal.html#privacidad">política de privacidad</a>.</span></label>
+      <p class="falla ancho campo" id="f-acepto" hidden><span class="falla">Marca la casilla para continuar.</span></p>
+      <button class="boton ancho" type="submit">Preparar mi mensaje</button>
+    </form>
+    <div class="mensaje" tabindex="-1" hidden><h2 class="sub">Tu mensaje está listo</h2><pre data-texto></pre>
+      <div class="hero__acciones" style="margin-top:0"><a class="boton" data-wa target="_blank" rel="noopener">Abrir WhatsApp</a><button class="boton boton--granate" type="button" data-copiar>Copiar mensaje</button></div>
+      <p class="nota" data-aviso style="margin-top:14px"></p></div>
+  </div>
+  <aside class="contacto__datos oscuro" aria-label="Datos de contacto">
+    <figure data-abre><img src="img/asesora.webp" alt="Retrato de la asesora de MYS" width="1300" height="1625" style="object-position:50% 25%"></figure>
+    <dl>
+      <div><dt>Te atiende</dt><dd><span data-dato="asesora" data-ej>Mariana Solís</span></dd></div>
+      <div><dt>WhatsApp y teléfono</dt><dd><span data-dato="telefono" data-ej>0000 0000 (por confirmar)</span></dd></div>
+      <div><dt>Correo</dt><dd><span data-dato="correo" data-ej>hola@ejemplo.com</span></dd></div>
+      <div><dt>Atención</dt><dd><span data-dato="asesoraAtiende">En línea, por videollamada</span></dd></div>
+      <div><dt>Horario</dt><dd><span data-dato="horario" data-ej>Lunes a viernes, de 8:00 a 17:00</span></dd></div>
+    </dl>
+  </aside>
+</section>
+<section class="seccion f-celeste" aria-labelledby="t-trae"><div class="encabezado"><h2 class="titulo" id="t-trae" data-sube>Qué tener a mano ese día</h2></div>
+<ul class="incluye" style="color:var(--granate)"><li class="sub" data-sube style="--i:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11.500 5.500 8l4.500 5L19 1l4 2.500L10.500 21z"/></svg><span>Tu pasaporte, aunque esté vencido</span></li><li class="sub" data-sube style="--i:1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11.500 5.500 8l4.500 5L19 1l4 2.500L10.500 21z"/></svg><span>Fechas aproximadas del viaje</span></li><li class="sub" data-sube style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11.500 5.500 8l4.500 5L19 1l4 2.500L10.500 21z"/></svg><span>Visas anteriores o negativas, si las tuviste</span></li><li class="sub" data-sube style="--i:3"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11.500 5.500 8l4.500 5L19 1l4 2.500L10.500 21z"/></svg><span>A qué te dedicas y desde cuándo</span></li><li class="sub" data-sube style="--i:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11.500 5.500 8l4.500 5L19 1l4 2.500L10.500 21z"/></svg><span>Quién paga el viaje</span></li><li class="sub" data-sube style="--i:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11.500 5.500 8l4.500 5L19 1l4 2.500L10.500 21z"/></svg><span>Las preguntas que te quitan el sueño</span></li></ul></section>
+</main>
+<footer class="pie oscuro">
+  <div class="pie__roseta" aria-hidden="true"><canvas data-guilloche="roseta" data-color="#8A2F4D" data-fase="0.6" data-grosor="0.8"></canvas></div>
+  <a class="pie__marca" href="index.html" aria-label="MYS, ir al inicio"><svg viewBox="-1 -40 282 141" class="pie__logo" aria-hidden="true"><path fill="#FFFFFF" d="M0,100V0H22L52,50 82,0H104V100H84V36L59,78H45L20,36V100Z"/><g transform="translate(107,0)"><path fill="#FFFFFF" d="M0,0H23L46.1,38.6 56,60.5V100H36V60Z"/><path fill="#FF6B5E" d="M93.3,-40H116.3L56,60.5 46.1,38.6Z"/></g><path fill="#FFFFFF" transform="translate(196,0)" d="M83,30H62C61,22 54,18 42,18C29,18 21,22 21,29C21,37 29,39 45,41C70,44 84,51 84,71C84,90 68,101 43,101C17,101 0,90 -1,68H20C21,78 29,83 43,83C56,83 63,79 63,71C63,63 55,61 39,59C14,56 0,48 0,30C0,11 16,-1 42,-1C67,-1 82,11 83,30Z"/></svg></a>
+  <div class="pie__listas">
+    <div><h2>Contacto</h2><ul>
+      <li><span data-dato="telefono" data-ej>0000 0000 (por confirmar)</span></li>
+      <li><span data-dato="correo" data-ej>hola@ejemplo.com</span></li>
+      <li><a href="contacto.html">Agendar asesoría</a></li>
+      <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+    </ul></div>
+    <div><h2>Redes sociales</h2><ul>
+      <li><span data-red="facebook">Facebook</span></li>
+      <li><span data-red="instagram">Instagram</span></li>
+      <li><span data-red="tiktok">TikTok</span></li>
+    </ul></div>
+    <div><h2>Información legal</h2><ul>
+      <li><a href="legal.html#aviso">Aviso legal</a></li>
+      <li><a href="legal.html#privacidad">Privacidad</a></li>
+    </ul></div>
+  </div>
+  <p class="pie__aviso nota">Multigestiones y Servicios, S.A. es una empresa privada de asesoría. No pertenece a ningún gobierno, embajada o consulado, y la decisión sobre cada visa es exclusiva de la autoridad consular.</p>
+  <button class="marcar" type="button" aria-pressed="false" hidden>Resaltar datos de ejemplo</button>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/rutas.js"></script>
+<script src="js/guilloche.js"></script>
+<script src="js/mys.js"></script>
+</body>
+</html>
